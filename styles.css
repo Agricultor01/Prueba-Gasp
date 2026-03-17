@@ -1,0 +1,43 @@
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box ;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.section{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+
+
+}
+
+.section-1{background: lightcoral;}
+.section-2{background: rgb(128, 240, 188);}
+.section-3{background: rgb(145, 128, 240);}
+.section-4{background: rgb(240, 204, 128);}
+
+
+.shape-fixed{
+    position: fixed;
+    top: 15%;
+    left: 18%;
+    width: 100px;
+    height: 100px;
+    margin-top: -90px;
+    margin-left: -90px;
+
+    background: white;
+    border: 6px solid black;
+
+    border-radius: 15px;
+
+}
